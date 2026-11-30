@@ -1,80 +1,82 @@
 import React from "react";
+import { FaUser, FaGraduationCap, FaLaptopCode } from "react-icons/fa";
+
+const EXTRA = [
+  { label: "Focus", value: "MERN Stack / Full Stack Web Development" },
+  { label: "Languages", value: "English, Hindi" },
+  { label: "Interests", value: "Web Development, UI Design, Problem Solving" },
+];
 
 export default function About() {
   return (
-    <section
-      id="about"
-      className="py-16 px-6 md:px-12 bg-slate-950 text-white"
-    >
-      <div className="max-w-6xl mx-auto">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            About Me
-          </h2>
-          <p className="text-gray-400 max-w-2xl mx-auto">
-            Passionate about building modern web applications and creating
-            responsive user experiences.
-          </p>
-        </div>
-
-        <div className="grid md:grid-cols-2 gap-10 items-center">
-          {/* Left Side */}
-          <div>
-            <h3 className="text-2xl font-semibold mb-4">
-              MERN Stack Developer
-            </h3>
-
-            <p className="text-gray-300 leading-relaxed mb-4">
-              I am a BCA student at IGNOU and a MERN Stack Developer with
-              hands-on experience building full-stack web applications using
-              React, Node.js, Express.js, MongoDB, and REST APIs.
-            </p>
-
-            <p className="text-gray-300 leading-relaxed">
-              Currently completing a 3-month internship where I work on
-              real-world projects, focusing on responsive design, authentication,
-              API integration, performance optimization, and deployment.
-            </p>
+    <section id="about" className="relative scroll-mt-24 px-6 py-14 text-white">
+      <div className="mx-auto max-w-7xl">
+        <div className="relative overflow-hidden rounded-3xl border border-purple-500/25 bg-gradient-to-br from-purple-500/10 to-white/[0.03] p-8 shadow-[0_0_50px_-12px_rgba(124,58,237,0.5)] backdrop-blur-xl md:p-10">
+          <div className="mb-8 flex items-center gap-3">
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-violet-600 to-fuchsia-600">
+              <FaUser aria-hidden="true" />
+            </span>
+            <h2 className="text-2xl font-bold md:text-3xl">About Me</h2>
           </div>
 
-          {/* Right Side */}
-          <div className="bg-slate-900 rounded-2xl p-6 shadow-lg border border-slate-800">
-            <ul className="space-y-4">
-              <li>
-                <span className="font-semibold text-indigo-400">
-                  Education:
-                </span>{" "}
-                BCA (Pursuing) - IGNOU
-              </li>
+          <div className="grid items-center gap-10 lg:grid-cols-[1.4fr_1fr]">
+            {/* Story */}
+            <div>
+              <div className="space-y-4 text-lg leading-relaxed text-gray-300">
+                <p>
+                  I&apos;m a BCA graduate from IGNOU and an aspiring Full Stack
+                  Developer specializing in the MERN stack. I build responsive,
+                  user-friendly web applications, from clean React interfaces to
+                  REST APIs backed by MongoDB.
+                </p>
+                <p>
+                  My projects include a full-stack social app with authentication
+                  and image uploads, an e-commerce shopping cart, and a travel
+                  package explorer. I value clean code, structured
+                  problem-solving, and learning new tools. I&apos;m now looking
+                  for an entry-level Full Stack / MERN role where I can
+                  contribute, learn, and grow.
+                </p>
+              </div>
 
-              <li>
-                <span className="font-semibold text-indigo-400">
-                  Experience:
-                </span>{" "}
-                3 Months Internship
-              </li>
+              <p className="mt-6 inline-block rounded-full border border-purple-400/30 bg-purple-500/10 px-5 py-2 text-sm font-medium text-purple-200">
+                Always learning. Always building. Always growing.
+              </p>
+            </div>
 
-              <li>
-                <span className="font-semibold text-indigo-400">
-                  Technologies:
-                </span>{" "}
-                HTML, CSS, JavaScript, React, Node.js, Express.js, MongoDB
-              </li>
+            {/* Education + details */}
+            <div className="relative">
+              <FaLaptopCode
+                aria-hidden="true"
+                className="pointer-events-none absolute -right-2 -top-6 text-7xl text-purple-500/20"
+              />
+              <div className="relative space-y-5 rounded-2xl border border-purple-500/20 bg-[#100B20]/60 p-6">
+                <div className="flex gap-4">
+                  <span className="mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-purple-500/15 text-purple-300">
+                    <FaGraduationCap aria-hidden="true" />
+                  </span>
+                  <div>
+                    <p className="text-sm font-semibold text-purple-300">Education</p>
+                    <p className="mt-1 text-gray-100">
+                      Bachelor of Computer Applications (BCA)
+                    </p>
+                    <p className="text-sm text-gray-400">
+                      Indira Gandhi National Open University (IGNOU)
+                    </p>
+                    <p className="text-sm text-gray-500">July 2023 – July 2026</p>
+                  </div>
+                </div>
 
-              <li>
-                <span className="font-semibold text-indigo-400">
-                  Languages:
-                </span>{" "}
-                English, Hindi
-              </li>
-
-              <li>
-                <span className="font-semibold text-indigo-400">
-                  Interests:
-                </span>{" "}
-                Web Development, UI Design, Problem Solving
-              </li>
-            </ul>
+                <dl className="space-y-4 border-t border-white/10 pt-5">
+                  {EXTRA.map(({ label, value }) => (
+                    <div key={label}>
+                      <dt className="text-sm font-semibold text-purple-300">{label}</dt>
+                      <dd className="text-gray-300">{value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            </div>
           </div>
         </div>
       </div>
