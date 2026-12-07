@@ -49,6 +49,11 @@ function useTypewriter(phrases, typeSpeed = 90, deleteSpeed = 45, pause = 1400) 
   const [deleting, setDeleting] = useState(false);
 
   useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setText(phrases[0]);
+      return undefined;
+    }
+
     const current = phrases[index];
     let timeout;
 
@@ -97,46 +102,13 @@ export default function Hero() {
           0.2
         );
 
-        // Gentle pulsing glow on the photo frame
-        gsap.to("[data-hero='ring']", {
-          opacity: 0.55,
-          duration: 2.5,
-          ease: "sine.inOut",
-          yoyo: true,
-          repeat: -1,
-        });
-
-        // Floating background orbs
+        // A restrained ambient drift keeps the hero alive without competing
+        // with the introduction or the project links.
         gsap.to("[data-hero='orb-a']", {
-          x: 40, y: 30, duration: 7, ease: "sine.inOut", yoyo: true, repeat: -1,
+          x: 18, y: 12, duration: 12, ease: "sine.inOut", yoyo: true, repeat: -1,
         });
         gsap.to("[data-hero='orb-b']", {
-          x: -30, y: -40, duration: 9, ease: "sine.inOut", yoyo: true, repeat: -1,
-        });
-
-        // Bubbles drifting around the photo card
-        gsap.utils.toArray("[data-hero='bubble']").forEach((el) => {
-          gsap.to(el, {
-            x: gsap.utils.random(-8, 8),
-            y: gsap.utils.random(-14, 14),
-            duration: gsap.utils.random(3, 5),
-            ease: "sine.inOut",
-            yoyo: true,
-            repeat: -1,
-            delay: gsap.utils.random(0, 2),
-          });
-        });
-
-        // Soft parallax on the photo as the page scrolls
-        gsap.to("[data-hero='photo']", {
-          y: -30,
-          ease: "none",
-          scrollTrigger: {
-            trigger: root.current,
-            start: "top top",
-            end: "bottom top",
-            scrub: true,
-          },
+          x: -14, y: -16, duration: 15, ease: "sine.inOut", yoyo: true, repeat: -1,
         });
       }, root);
 
@@ -152,8 +124,8 @@ export default function Hero() {
       ref={root}
       className="relative flex min-h-screen items-center overflow-hidden px-6 pb-16 pt-32 text-white"
     >
-      {/* background: grid, glow orbs, wave blob and big rings */}
-      {/* <div
+      {/* Quiet grid and slow ambient glows add depth without visual noise. */}
+      <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 opacity-[0.06]"
         style={{
@@ -166,14 +138,7 @@ export default function Hero() {
       />
       <div data-hero="orb-a" aria-hidden="true" className="pointer-events-none absolute -left-24 top-20 h-96 w-96 rounded-full bg-purple-700/25 blur-3xl" />
       <div data-hero="orb-b" aria-hidden="true" className="pointer-events-none absolute -right-24 bottom-10 h-96 w-96 rounded-full bg-fuchsia-700/20 blur-3xl" />
-      <div aria-hidden="true" className="pointer-events-none absolute -bottom-24 -left-40 h-80 w-[30rem] rounded-[50%] bg-gradient-to-tr from-purple-900/60 to-transparent blur-2xl" />
-      <div aria-hidden="true" className="pointer-events-none absolute -right-48 top-8 hidden h-[36rem] w-[36rem] rounded-full border border-purple-500/20 lg:block" />
-      <div aria-hidden="true" className="pointer-events-none absolute -right-20 bottom-0 hidden h-[26rem] w-[26rem] rounded-full border border-purple-500/15 lg:block" /> */}
-
-      {/* sparkles */}
-      <span aria-hidden="true" className="pointer-events-none absolute left-4 top-1/3 animate-pulse text-lg text-purple-300">✦</span>
-      <span aria-hidden="true" className="pointer-events-none absolute left-[52%] top-[30%] hidden animate-pulse text-xl text-purple-300 lg:block">✦</span>
-      <span aria-hidden="true" className="pointer-events-none absolute bottom-24 left-[46%] hidden animate-pulse text-sm text-fuchsia-300 lg:block">✦</span>
+      <div aria-hidden="true" className="pointer-events-none absolute -bottom-24 -left-40 h-80 w-[30rem] rounded-[50%] bg-gradient-to-tr from-purple-900/40 to-transparent blur-2xl" />
 
       <div className="relative mx-auto grid w-full max-w-7xl items-center gap-14 lg:grid-cols-[1.15fr_1fr]">
         {/* LEFT */}
@@ -206,6 +171,7 @@ export default function Hero() {
           >
             <span aria-hidden="true" className="h-px w-8 bg-gradient-to-r from-transparent to-purple-400" />
             <span aria-hidden="true">{text}</span>
+            <span className="sr-only">Full Stack Web Developer</span>
             <span aria-hidden="true" className="-ml-2 animate-pulse text-fuchsia-500">|</span>
             <span aria-hidden="true" className="h-px w-8 bg-gradient-to-l from-transparent to-purple-400" />
           </h2>
@@ -311,7 +277,6 @@ export default function Hero() {
             ))} */}
 
             {/* sparkle + burst lines */}
-            <span aria-hidden="true" className="absolute -left-10 top-1/3 hidden animate-pulse text-xl text-purple-200 sm:block">✦</span>
             {/* <svg
               aria-hidden="true"
               viewBox="0 0 40 40"
