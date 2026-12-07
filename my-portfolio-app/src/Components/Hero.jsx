@@ -124,18 +124,7 @@ export default function Hero() {
       ref={root}
       className="relative flex min-h-screen items-center overflow-hidden px-6 pb-16 pt-32 text-white"
     >
-      {/* Quiet grid and slow ambient glows add depth without visual noise. */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-[0.06]"
-        style={{
-          backgroundImage:
-            "linear-gradient(#a78bfa 1px, transparent 1px), linear-gradient(90deg, #a78bfa 1px, transparent 1px)",
-          backgroundSize: "56px 56px",
-          maskImage: "radial-gradient(ellipse at center, black 30%, transparent 75%)",
-          WebkitMaskImage: "radial-gradient(ellipse at center, black 30%, transparent 75%)",
-        }}
-      />
+      {/* Subtle ambient glows behind the hero content. */}
       <div data-hero="orb-a" aria-hidden="true" className="pointer-events-none absolute -left-24 top-20 h-96 w-96 rounded-full bg-purple-700/25 blur-3xl" />
       <div data-hero="orb-b" aria-hidden="true" className="pointer-events-none absolute -right-24 bottom-10 h-96 w-96 rounded-full bg-fuchsia-700/20 blur-3xl" />
       <div aria-hidden="true" className="pointer-events-none absolute -bottom-24 -left-40 h-80 w-[30rem] rounded-[50%] bg-gradient-to-tr from-purple-900/40 to-transparent blur-2xl" />
