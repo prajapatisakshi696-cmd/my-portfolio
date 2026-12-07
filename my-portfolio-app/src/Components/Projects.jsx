@@ -25,9 +25,9 @@ const PROJECTS = [
     title: "Travio – Travel Package Explorer",
     desc: "Explore destinations and view package details in an interactive, responsive layout.",
     tags: ["Nextjs", "Responsive UI"],
-    image: "/projects/travel-explorer.png",
-    github: "https://github.com/prajapatisakshi696-cmd/travel-package-explorer",
-    live: "https://travel-package-explorer.vercel.app/",
+    image: "/projects/travio.png",
+    github: "https://github.com/prajapatisakshi696-cmd/travio",
+    live: "https://travio-jade.vercel.app/",
   },
   
   // {
