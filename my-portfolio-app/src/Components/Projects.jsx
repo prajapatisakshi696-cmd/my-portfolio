@@ -36,14 +36,7 @@ tags: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
     live: "https://travio-jade.vercel.app/",
   },
   
-  // {
-  //   title: "Fetch User Using API",
-  //   desc: "React app that fetches user data from an API and renders it dynamically.",
-  //   tags: ["React.js", "REST API"],
-  //   image: "/projects/fetch-user.png",
-  //   github: "https://github.com/prajapatisakshi696-cmd/fetch-user-using-api",
-  //   live: "https://fetch-user-using-api.vercel.app/",
-  // },
+
 ];
 
 function Thumbnail({ src, title }) {
