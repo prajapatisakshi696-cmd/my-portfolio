@@ -169,10 +169,7 @@ export default function Hero() {
           </h2>
 
           <p data-hero="item" className="mt-5 max-w-md text-base leading-relaxed text-gray-400 sm:text-[17px]">
-            I&apos;m a MERN Stack Developer passionate about building clean,
-            responsive, and scalable web applications. I enjoy solving
-            problems, learning new technologies, and creating meaningful
-            digital experiences.
+           I'm a Full Stack Developer specializing in React.js, Node.js, Express.js, and MongoDB. I build responsive web applications, develop REST APIs, implement authentication, and work with database integration to create practical, user-focused solutions.
           </p>
 
           <div data-hero="item" className="mt-7 flex flex-wrap gap-3">
