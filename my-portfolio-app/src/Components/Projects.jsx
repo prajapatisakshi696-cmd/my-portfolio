@@ -36,7 +36,14 @@ tags: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
     live: "https://travio-jade.vercel.app/",
   },
   
-
+{
+    title: "showing-planner – Event Planning App",
+    desc: "Plan and manage events with a user-friendly interface, including scheduling and guest management.",
+    tags: ["React", "Event Management", "Scheduling", "Guest Management", "User-Friendly UI"],
+    image: "/projects/showing-planner.png",
+    github: "https://github.com/prajapatisakshi696-cmd/showing-planner",
+    live: "https://showing-planner.vercel.app/",
+}
 ];
 
 function Thumbnail({ src, title }) {
