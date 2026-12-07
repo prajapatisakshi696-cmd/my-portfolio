@@ -1,14 +1,14 @@
 import React, { useEffect, useState } from "react";
 import {
-  FaBars, FaTimes, FaDownload, FaHome, FaUser, FaLaptopCode, FaCode, FaEnvelope, FaArrowRight,
+  FaBars, FaTimes, FaDownload, FaArrowRight,
 } from "react-icons/fa";
 
 const LINKS = [
-  { id: "home", label: "Home", Icon: FaHome },
-  { id: "about", label: "About", Icon: FaUser },
-  { id: "projects", label: "Projects", Icon: FaLaptopCode },
-  { id: "skills", label: "Skills", Icon: FaCode },
-  { id: "contact", label: "Contact", Icon: FaEnvelope },
+  { id: "home", label: "Home" },
+  { id: "about", label: "About" },
+  { id: "projects", label: "Projects" },
+  { id: "skills", label: "Skills" },
+  { id: "contact", label: "Contact" },
 ];
 
 const RESUME_URL = "/Sakshi_Resume(full stack developer).pdf";
@@ -105,18 +105,17 @@ export default function Navbar() {
           className="hidden items-center gap-1 md:flex"
           aria-label="Primary"
         >
-          {LINKS.map(({ id, label, Icon }) => (
+          {LINKS.map(({ id, label }) => (
             <button
               key={id}
               onClick={() => scrollTo(id)}
               aria-current={active === id ? "page" : undefined}
-              className={`inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-sm font-medium transition ${focusRing} ${
+              className={`inline-flex items-center rounded-full px-4 py-2 text-sm font-medium transition ${focusRing} ${
                 active === id
-                  ? "border-purple-400/50 bg-purple-500/25 text-white shadow-[0_0_18px_rgba(168,85,247,0.35)]"
-                  : "border-transparent text-gray-400 hover:text-white"
+                  ? "bg-purple-500/25 text-white"
+                  : "text-gray-300 hover:text-white"
               }`}
             >
-              <Icon aria-hidden="true" className="text-xs" />
               {label}
             </button>
           ))}
@@ -127,14 +126,14 @@ export default function Navbar() {
           <a
             href={RESUME_URL}
             download
-            className={`inline-flex items-center gap-2 rounded-lg border border-purple-500/40 px-4 py-2 text-sm font-medium text-gray-200 transition hover:border-purple-300 hover:text-white ${focusRing}`}
+            className={`inline-flex items-center gap-2 rounded-full border border-purple-500/30 px-5 py-2.5 text-sm font-semibold text-gray-100 transition hover:border-purple-300 hover:text-white ${focusRing}`}
           >
             <FaDownload className="text-xs" />
             Resume
           </a>
           <button
             onClick={() => scrollTo("contact")}
-            className={`rounded-lg bg-gradient-to-r from-violet-600 to-fuchsia-600 px-5 py-2 text-sm font-medium text-white shadow-lg shadow-purple-900/40 transition hover:brightness-110 ${focusRing}`}
+            className={`rounded-full bg-gradient-to-r from-violet-600 to-fuchsia-600 px-6 py-2.5 text-sm font-semibold text-white shadow-lg shadow-purple-900/40 transition hover:brightness-110 ${focusRing}`}
           >
             <span className="inline-flex items-center gap-2">
               Let&apos;s Talk

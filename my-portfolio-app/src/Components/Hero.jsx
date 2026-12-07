@@ -190,94 +190,35 @@ export default function Hero() {
 
         {/* RIGHT */}
         <div className="flex justify-center lg:justify-end">
-          <div data-hero="photo" className="relative">
-            {/* big concentric halos behind the photo */}
-            {/* <div aria-hidden="true" className="absolute left-1/2 top-1/2 h-[24rem] w-[24rem] -translate-x-1/2 -translate-y-1/2 rounded-full border border-purple-500/25 bg-[radial-gradient(circle,rgba(124,58,237,0.22),transparent_68%)]" /> */}
-            {/* <div aria-hidden="true" className="absolute left-1/2 top-1/2 h-[34rem] w-[34rem] -translate-x-1/2 -translate-y-1/2 rounded-full border border-purple-500/15" /> */}
-
-            <div aria-hidden="true" className="absolute -inset-6 rounded-[2.5rem] bg-purple-600/30 blur-2xl" />
-            {/* gradient frame */}
-            <div
-              data-hero="ring"
-              aria-hidden="true"
-              className="absolute -inset-1.5 rounded-[2rem] bg-gradient-to-br from-violet-500 via-fuchsia-500 to-violet-700"
-            />
-
-            {/* photo card: the colored backdrop replaces the white photo background */}
-            <div className="relative aspect-[4/5] w-56 overflow-hidden rounded-[2rem] bg-gradient-to-br from-violet-300 via-purple-300 to-fuchsia-300 sm:w-60 md:w-64 lg:w-72">
-              {imgFailed ? (
-                <div
-                  role="img"
-                  aria-label="Sakshi Prajapati"
-                  className="flex h-full w-full items-center justify-center text-6xl font-bold text-purple-700"
-                >
-                  SP
+          <div data-hero="visual" className="relative w-full max-w-[29rem] px-3 pb-10 pt-8 sm:px-5">
+            <div aria-hidden="true" className="absolute inset-8 rounded-full bg-purple-600/20 blur-3xl" />
+            <div className="relative rounded-[2.5rem] bg-gradient-to-br from-violet-600 via-fuchsia-500 to-purple-700 p-[5px] shadow-[0_25px_90px_-30px_rgba(168,85,247,0.75)]">
+              <div className="rounded-[2.2rem] bg-[#0b0718] p-5 sm:p-7">
+                <div className="overflow-hidden rounded-2xl border border-purple-400/20 bg-gradient-to-br from-[#21143c] to-[#100a20] shadow-2xl shadow-purple-950/60">
+                  <div className="flex items-center gap-2 border-b border-white/5 px-5 py-4">
+                    <span className="h-3 w-3 rounded-full bg-red-500" />
+                    <span className="h-3 w-3 rounded-full bg-amber-400" />
+                    <span className="h-3 w-3 rounded-full bg-green-500" />
+                    <span className="ml-auto font-mono text-[10px] text-purple-300/50">portfolio.jsx</span>
+                  </div>
+                  <div aria-hidden="true" className="space-y-4 px-5 py-6 sm:px-6 sm:py-7">
+                    <div className="font-mono text-xs text-purple-300/60">&lt;Developer /&gt;</div>
+                    <div className="flex gap-1.5"><span className="h-2 w-16 rounded-full bg-fuchsia-400" /><span className="h-2 w-24 rounded-full bg-indigo-400" /></div>
+                    <div className="flex gap-1.5 pl-4"><span className="h-2 w-24 rounded-full bg-fuchsia-500" /><span className="h-2 w-14 rounded-full bg-emerald-400" /><span className="h-2 w-16 rounded-full bg-amber-400" /></div>
+                    <div className="flex gap-1.5 pl-4"><span className="h-2 w-16 rounded-full bg-indigo-400" /><span className="h-2 w-24 rounded-full bg-purple-400" /></div>
+                    <div className="flex gap-1.5 pl-4"><span className="h-2 w-28 rounded-full bg-emerald-400" /><span className="h-2 w-16 rounded-full bg-fuchsia-400" /></div>
+                    <div className="flex items-center justify-between pt-1"><div className="space-y-2"><div className="flex gap-1.5"><span className="h-2 w-12 rounded-full bg-purple-400" /><span className="h-2 w-20 rounded-full bg-indigo-400" /></div><span className="block h-2 w-9 rounded-full bg-amber-400" /></div><span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-violet-600 to-fuchsia-600 text-2xl font-extrabold text-white shadow-lg shadow-purple-900/40">SP</span></div>
+                  </div>
                 </div>
-              ) : (
-                <img
-                  src={PHOTO_URL}
-                  alt="Sakshi Prajapati"
-                  width="384"
-                  height="480"
-                  fetchpriority="high"
-                  onError={() => setImgFailed(true)}
-                  className={`h-full w-full object-cover object-top ${
-                    PHOTO_HAS_WHITE_BG ? "mix-blend-multiply" : ""
-                  }`}
-                />
-              )}
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#100B20]/40 to-transparent"
-              />
+                <div aria-hidden="true" className="mx-auto mt-5 h-5 w-[88%] rounded-b-xl border-x border-b border-purple-400/20 bg-gradient-to-b from-[#251443] to-[#100a20]" />
+                <div aria-hidden="true" className="mx-auto -mt-5 h-1.5 w-16 rounded-full bg-purple-400/30" />
+              </div>
             </div>
-
-            {/* bubbles on all four sides of the photo card */}
-            {/* {PHOTO_BUBBLES.map((b, i) => (
-              <span
-                key={i}
-                data-hero="bubble"
-                aria-hidden="true"
-                className={`absolute rounded-full border border-purple-300/30 ${b.cls}`}
-                style={{
-                  width: b.size,
-                  height: b.size,
-                  background: BUBBLE_BG,
-                  boxShadow: "0 0 22px rgba(168,85,247,0.35)",
-                }}
-              />
-            ))} */}
-
-            {/* sparkle + burst lines */}
-            {/* <svg
-              aria-hidden="true"
-              viewBox="0 0 40 40"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="3"
-              strokeLinecap="round"
-              className="absolute -right-12 -top-10 hidden h-10 w-10 text-fuchsia-300 sm:block"
-            >
-              <path d="M6 30 L15 22" />
-              <path d="M19 37 L28 25" />
-              <path d="M24 12 L37 10" />
-            </svg> */}
-
-            {/* handwritten tagline with underline swoosh */}
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute -left-72 bottom-24 hidden -rotate-6 xl:block"
-            >
-              <p
-                className="text-3xl text-purple-800"
-                style={{ fontFamily: "'Caveat', 'Brush Script MT', cursive" }}
-              >
-                Dream · Code · Grow
-              </p>
-              <svg viewBox="0 0 180 12" fill="none" className="mt-1 h-3 w-44 text-purple-800">
-                <path d="M2 9 C 50 2, 110 2, 178 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-              </svg>
-            </div>
+            <span className="absolute left-0 top-12 inline-flex items-center gap-2 rounded-full border border-purple-400/20 bg-[#100a20] px-3 py-2 text-xs font-semibold text-gray-200 shadow-xl"><FaReact className="text-cyan-300" /> React</span>
+            <span className="absolute -right-1 top-[43%] inline-flex items-center gap-2 rounded-full border border-purple-400/20 bg-[#100a20] px-3 py-2 text-xs font-semibold text-gray-200 shadow-xl"><FaNodeJs className="text-green-400" /> Node.js</span>
+            <span className="absolute bottom-16 left-0 inline-flex items-center gap-2 rounded-full border border-purple-400/20 bg-[#100a20] px-3 py-2 text-xs font-semibold text-gray-200 shadow-xl"><SiMongodb className="text-green-400" /> MongoDB</span>
+            <span className="absolute bottom-1 right-2 inline-flex items-center gap-2 rounded-full border border-purple-400/20 bg-[#100a20] px-3 py-2 text-xs font-semibold text-gray-200 shadow-xl"><SiNextdotjs className="text-white" /> Next.js</span>
+            <p className="absolute bottom-0 left-1/2 -translate-x-1/2 whitespace-nowrap font-serif text-lg font-bold italic text-purple-300">Dream · Code · Grow</p>
           </div>
         </div>
       </div>
