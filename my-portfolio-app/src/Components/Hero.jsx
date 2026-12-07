@@ -70,7 +70,7 @@ export default function Hero() {
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            "radial-gradient(ellipse 42% 58% at 76% 48%, rgba(124,58,237,0.16), transparent 76%), radial-gradient(ellipse 48% 44% at 8% 16%, rgba(168,85,247,0.10), transparent 78%)",
+            "radial-gradient(ellipse 42% 58% at 76% 48%, rgba(124,58,237,0.15), transparent 76%), radial-gradient(ellipse 48% 44% at 8% 16%, rgba(168,85,247,0.08), transparent 78%), #050510",
         }}
       />
 
