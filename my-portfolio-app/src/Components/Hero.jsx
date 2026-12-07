@@ -6,7 +6,10 @@ import {
   FaEnvelope,
   FaDownload,
   FaArrowRight,
+  FaReact,
+  FaNodeJs,
 } from "react-icons/fa";
+import { SiMongodb, SiNextdotjs } from "react-icons/si";
 
 const PHRASES = [
   "Full Stack Web Developer",
@@ -18,25 +21,6 @@ const EMAIL = "sakshiprajapati696@gmail.com";
 const GITHUB_URL = "https://github.com/prajapatisakshi696-cmd";
 const LINKEDIN_URL = "https://www.linkedin.com/in/sakshi-rodhia";
 const RESUME_URL = "/Sakshi_Resume(full stack developer).pdf";
-const PHOTO_URL = "/Profile.jpeg";
-// true  -> photo has a white background (blended into the purple card)
-// false -> you use a transparent PNG (set PHOTO_URL to "/profile.png")
-const PHOTO_HAS_WHITE_BG = true;
-
-// Small glass bubbles placed around the photo card (top, right, bottom, left)
-// const PHOTO_BUBBLES = [
-//   { cls: "-top-7 left-8", size: 40 },
-//   { cls: "-top-3 right-16", size: 20 },
-//   { cls: "-right-5 top-[38%] sm:-right-9", size: 54 },
-//   { cls: "-right-2 bottom-12", size: 24 },
-//   { cls: "-bottom-7 right-14", size: 44 },
-//   { cls: "-bottom-3 left-16", size: 22 },
-//   { cls: "-left-5 top-[14%] sm:-left-8", size: 46 },
-//   { cls: "-left-3 top-[58%] sm:-left-6", size: 26 },
-// ];
-// const BUBBLE_BG =
-//   "radial-gradient(circle at 30% 28%, rgba(233,213,255,0.45), rgba(139,92,246,0.16) 55%, rgba(124,58,237,0.05) 100%)";
-
 const SOCIALS = [
   { href: GITHUB_URL, label: "GitHub profile", Icon: FaGithub, external: true },
   { href: LINKEDIN_URL, label: "LinkedIn profile", Icon: FaLinkedin, external: true },
@@ -82,7 +66,6 @@ function useTypewriter(phrases, typeSpeed = 90, deleteSpeed = 45, pause = 1400) 
 export default function Hero() {
   const root = useRef(null);
   const text = useTypewriter(PHRASES);
-  const [imgFailed, setImgFailed] = useState(false);
 
   useLayoutEffect(() => {
     const mm = gsap.matchMedia();
@@ -97,7 +80,7 @@ export default function Hero() {
           duration: 0.8,
           stagger: 0.12,
         }).from(
-          "[data-hero='photo']",
+          "[data-hero='visual']",
           { opacity: 0, scale: 0.88, duration: 1, ease: "back.out(1.4)" },
           0.2
         );
@@ -122,14 +105,14 @@ export default function Hero() {
     <section
       id="home"
       ref={root}
-      className="relative flex min-h-screen items-center overflow-hidden px-6 pb-16 pt-32 text-white"
+      className="relative flex min-h-screen items-center overflow-hidden px-6 pb-16 pt-28 text-white"
     >
       {/* Subtle ambient glows behind the hero content. */}
       <div data-hero="orb-a" aria-hidden="true" className="pointer-events-none absolute -left-24 top-20 h-96 w-96 rounded-full bg-purple-700/25 blur-3xl" />
       <div data-hero="orb-b" aria-hidden="true" className="pointer-events-none absolute -right-24 bottom-10 h-96 w-96 rounded-full bg-fuchsia-700/20 blur-3xl" />
       <div aria-hidden="true" className="pointer-events-none absolute -bottom-24 -left-40 h-80 w-[30rem] rounded-[50%] bg-gradient-to-tr from-purple-900/40 to-transparent blur-2xl" />
 
-      <div className="relative mx-auto grid w-full max-w-7xl items-center gap-14 lg:grid-cols-[1.15fr_1fr]">
+      <div className="relative mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-[1.08fr_0.92fr] xl:gap-16">
         {/* LEFT */}
         <div>
           <span
@@ -145,12 +128,12 @@ export default function Hero() {
 
           <h1
             data-hero="item"
-            className="mt-5 text-4xl font-bold leading-tight tracking-tight sm:text-5xl"
+            className="mt-6 max-w-2xl text-5xl font-extrabold leading-[0.98] tracking-tight sm:text-6xl lg:text-[4.25rem]"
           >
             Hi, I&apos;m{" "}
-            <span className="whitespace-nowrap bg-gradient-to-r from-violet-400 via-purple-500 to-fuchsia-500 bg-clip-text text-transparent">
-              Sakshi Prajapati
-            </span>
+            <span className="bg-gradient-to-r from-violet-400 via-purple-400 to-fuchsia-500 bg-clip-text text-transparent">Sakshi</span>
+            <br className="hidden sm:block" />
+            <span className="bg-gradient-to-r from-violet-400 via-purple-400 to-fuchsia-500 bg-clip-text text-transparent">Prajapati</span>
           </h1>
 
           <h2
@@ -165,7 +148,7 @@ export default function Hero() {
             <span aria-hidden="true" className="h-px w-8 bg-gradient-to-l from-transparent to-purple-400" />
           </h2>
 
-          <p data-hero="item" className="mt-5 max-w-md text-base leading-relaxed text-gray-400 sm:text-[17px]">
+          <p data-hero="item" className="mt-6 max-w-xl text-base leading-relaxed text-gray-400 sm:text-[17px]">
             I&apos;m a MERN Stack Developer passionate about building clean,
             responsive, and scalable web applications. I enjoy solving
             problems, learning new technologies, and creating meaningful
