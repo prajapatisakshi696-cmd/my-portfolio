@@ -11,7 +11,7 @@ const LINKS = [
   { id: "contact", label: "Contact", Icon: FaEnvelope },
 ];
 
-const RESUME_URL = "/Sakshi-resume.pdf";
+const RESUME_URL = "/Sakshi_Resume(full stack developer).pdf";
 
 export default function Navbar() {
   const [active, setActive] = useState("home");

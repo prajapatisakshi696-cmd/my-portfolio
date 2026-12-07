@@ -17,7 +17,7 @@ const PHRASES = [
 const EMAIL = "sakshiprajapati696@gmail.com";
 const GITHUB_URL = "https://github.com/prajapatisakshi696-cmd";
 const LINKEDIN_URL = "https://www.linkedin.com/in/sakshi-rodhia";
-const RESUME_URL = "/Sakshi-resume.pdf";
+const RESUME_URL = "/Sakshi_Resume(full stack developer).pdf";
 const PHOTO_URL = "/Profile.jpeg";
 // true  -> photo has a white background (blended into the purple card)
 // false -> you use a transparent PNG (set PHOTO_URL to "/profile.png")
