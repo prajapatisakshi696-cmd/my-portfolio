@@ -42,7 +42,7 @@ tags: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
     tags: ["React", "Event Management", "Scheduling", "Guest Management", "User-Friendly UI"],
     image: "/projects/showing-planner.png",
     github: "https://github.com/prajapatisakshi696-cmd/showing-planner",
-    live: "https://showing-planner.vercel.app/",
+    live: "https://showing-planner-olive.vercel.app/",
 }
 ];
 
