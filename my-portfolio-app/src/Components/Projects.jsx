@@ -21,14 +21,14 @@ const PROJECTS = [
     github: "https://github.com/prajapatisakshi696-cmd/SupportHub",
     live: "https://support-hub-weld.vercel.app/",
   },
-  // {
-  //   title: "Travel Package Explorer",
-  //   desc: "Explore destinations and view package details in an interactive, responsive layout.",
-  //   tags: ["React.js", "Responsive UI"],
-  //   image: "/projects/travel-explorer.png",
-  //   github: "https://github.com/prajapatisakshi696-cmd/travel-package-explorer",
-  //   live: "https://travel-package-explorer.vercel.app/",
-  // },
+  {
+    title: "Travio – Travel Package Explorer",
+    desc: "Explore destinations and view package details in an interactive, responsive layout.",
+    tags: ["Nextjs", "Responsive UI"],
+    image: "/projects/travel-explorer.png",
+    github: "https://github.com/prajapatisakshi696-cmd/travel-package-explorer",
+    live: "https://travel-package-explorer.vercel.app/",
+  },
   
   // {
   //   title: "Fetch User Using API",
