@@ -17,7 +17,7 @@ const PROJECTS = [
     title: "SupportHub – Customer Support Platform",
     desc: "A platform for managing customer support tickets, with user authentication and ticket tracking.",
     tags: ["React.js", "Tailwind CSS"],
-    image: "/projects/supporthub.png",
+    image: "/projects/SupportHub.png",
     github: "https://github.com/prajapatisakshi696-cmd/SupportHub",
     live: "https://support-hub-weld.vercel.app/",
   },
