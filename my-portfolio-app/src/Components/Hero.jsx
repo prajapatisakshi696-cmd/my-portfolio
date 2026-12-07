@@ -7,9 +7,7 @@ import {
   FaDownload,
   FaArrowRight,
   FaReact,
-  FaNodeJs,
 } from "react-icons/fa";
-import { SiMongodb, SiNextdotjs } from "react-icons/si";
 
 const PHRASES = [
   "Full Stack Web Developer",
@@ -218,7 +216,7 @@ export default function Hero() {
                     <span className="h-3 w-3 rounded-full bg-green-500" />
                     <span className="ml-auto font-mono text-[10px] text-purple-300/50">portfolio.jsx</span>
                   </div>
-                  <div className="grid grid-cols-[minmax(0,1fr)_7rem] items-center gap-4 px-5 py-6 sm:px-6 sm:py-7">
+                  <div className="grid grid-cols-[minmax(0,1fr)_8rem] items-center gap-4 px-5 py-6 sm:px-6 sm:py-7">
                     <div aria-hidden="true" className="space-y-4 overflow-hidden">
                       <div className="font-mono text-xs text-purple-300/60">&lt;Developer /&gt;</div>
                       <div className="flex gap-1.5"><span className="h-2 w-16 shrink-0 rounded-full bg-fuchsia-400" /><span className="h-2 w-24 shrink-0 rounded-full bg-indigo-400" /></div>
@@ -234,7 +232,7 @@ export default function Hero() {
                         width="224"
                         height="280"
                         fetchpriority="high"
-                        className="aspect-[4/5] h-full w-full object-cover object-top mix-blend-multiply"
+                        className="aspect-[4/5] w-full object-cover object-top mix-blend-multiply"
                       />
                     </div>
                   </div>
@@ -243,10 +241,18 @@ export default function Hero() {
                 <div aria-hidden="true" className="mx-auto -mt-5 h-1.5 w-16 rounded-full bg-purple-400/30" />
               </div>
             </div>
-            <span className="absolute left-0 top-12 inline-flex items-center gap-2 rounded-full border border-purple-400/20 bg-[#100a20] px-3 py-2 text-xs font-semibold text-gray-200 shadow-xl"><FaReact className="text-cyan-300" /> React</span>
-            <span className="absolute -right-1 top-[43%] inline-flex items-center gap-2 rounded-full border border-purple-400/20 bg-[#100a20] px-3 py-2 text-xs font-semibold text-gray-200 shadow-xl"><FaNodeJs className="text-green-400" /> Node.js</span>
-            <span className="absolute bottom-16 left-0 inline-flex items-center gap-2 rounded-full border border-purple-400/20 bg-[#100a20] px-3 py-2 text-xs font-semibold text-gray-200 shadow-xl"><SiMongodb className="text-green-400" /> MongoDB</span>
-            <span className="absolute bottom-1 right-2 inline-flex items-center gap-2 rounded-full border border-purple-400/20 bg-[#100a20] px-3 py-2 text-xs font-semibold text-gray-200 shadow-xl"><SiNextdotjs className="text-white" /> Next.js</span>
+            <a
+              href="https://github.com/prajapatisakshi696-cmd/travio"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="absolute -right-1 top-1 z-10 flex items-center gap-3 rounded-2xl border border-purple-300/20 bg-[#100a20]/95 px-4 py-3 shadow-xl shadow-purple-950/50 backdrop-blur transition hover:-translate-y-1 hover:border-purple-300/50 sm:-right-3"
+            >
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 text-lg text-white"><FaGithub aria-hidden="true" /></span>
+              <span>
+                <span className="block text-[10px] font-medium uppercase tracking-[0.14em] text-purple-300">Featured project</span>
+                <span className="mt-0.5 flex items-center gap-1.5 text-sm font-semibold text-white">Travio <FaArrowRight aria-hidden="true" className="text-[10px]" /></span>
+              </span>
+            </a>
             <p className="absolute bottom-0 left-1/2 -translate-x-1/2 whitespace-nowrap font-serif text-lg font-bold italic text-purple-300">Dream · Code · Grow</p>
           </div>
         </div>
