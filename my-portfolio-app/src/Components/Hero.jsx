@@ -6,7 +6,6 @@ import {
   FaEnvelope,
   FaDownload,
   FaArrowRight,
-  FaReact,
 } from "react-icons/fa";
 
 const PHRASES = [
