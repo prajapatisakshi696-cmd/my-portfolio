@@ -6,7 +6,10 @@ import {
   FaEnvelope,
   FaDownload,
   FaArrowRight,
+  FaReact,
+  FaNodeJs,
 } from "react-icons/fa";
+import { SiMongodb, SiNextdotjs } from "react-icons/si";
 
 const PHRASES = [
   "Full Stack Web Developer",
