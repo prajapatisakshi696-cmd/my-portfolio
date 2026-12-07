@@ -21,7 +21,7 @@ const EMAIL = "sakshiprajapati696@gmail.com";
 const GITHUB_URL = "https://github.com/prajapatisakshi696-cmd";
 const LINKEDIN_URL = "https://www.linkedin.com/in/sakshi-rodhia";
 const RESUME_URL = "/Sakshi_Resume(full stack developer).pdf";
-const PHOTO_URL = "/Profile.jpeg";
+const PHOTO_URL = "/Profile.jpg";
 // true  -> photo has a white background (blended into the purple card)
 // false -> you use a transparent PNG (set PHOTO_URL to "/profile.png")
 const PHOTO_HAS_WHITE_BG = true;
@@ -221,13 +221,25 @@ export default function Hero() {
                     <span className="h-3 w-3 rounded-full bg-green-500" />
                     <span className="ml-auto font-mono text-[10px] text-purple-300/50">portfolio.jsx</span>
                   </div>
-                  <div aria-hidden="true" className="space-y-4 px-5 py-6 sm:px-6 sm:py-7">
-                    <div className="font-mono text-xs text-purple-300/60">&lt;Developer /&gt;</div>
-                    <div className="flex gap-1.5"><span className="h-2 w-16 rounded-full bg-fuchsia-400" /><span className="h-2 w-24 rounded-full bg-indigo-400" /></div>
-                    <div className="flex gap-1.5 pl-4"><span className="h-2 w-24 rounded-full bg-fuchsia-500" /><span className="h-2 w-14 rounded-full bg-emerald-400" /><span className="h-2 w-16 rounded-full bg-amber-400" /></div>
-                    <div className="flex gap-1.5 pl-4"><span className="h-2 w-16 rounded-full bg-indigo-400" /><span className="h-2 w-24 rounded-full bg-purple-400" /></div>
-                    <div className="flex gap-1.5 pl-4"><span className="h-2 w-28 rounded-full bg-emerald-400" /><span className="h-2 w-16 rounded-full bg-fuchsia-400" /></div>
-                    <div className="flex items-center justify-between pt-1"><div className="space-y-2"><div className="flex gap-1.5"><span className="h-2 w-12 rounded-full bg-purple-400" /><span className="h-2 w-20 rounded-full bg-indigo-400" /></div><span className="block h-2 w-9 rounded-full bg-amber-400" /></div><span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-violet-600 to-fuchsia-600 text-2xl font-extrabold text-white shadow-lg shadow-purple-900/40">SP</span></div>
+                  <div className="grid grid-cols-[minmax(0,1fr)_7rem] items-center gap-4 px-5 py-6 sm:px-6 sm:py-7">
+                    <div aria-hidden="true" className="space-y-4 overflow-hidden">
+                      <div className="font-mono text-xs text-purple-300/60">&lt;Developer /&gt;</div>
+                      <div className="flex gap-1.5"><span className="h-2 w-16 shrink-0 rounded-full bg-fuchsia-400" /><span className="h-2 w-24 shrink-0 rounded-full bg-indigo-400" /></div>
+                      <div className="flex gap-1.5 pl-3"><span className="h-2 w-20 shrink-0 rounded-full bg-fuchsia-500" /><span className="h-2 w-12 shrink-0 rounded-full bg-emerald-400" /></div>
+                      <div className="flex gap-1.5 pl-3"><span className="h-2 w-14 shrink-0 rounded-full bg-indigo-400" /><span className="h-2 w-20 shrink-0 rounded-full bg-purple-400" /></div>
+                      <div className="flex gap-1.5 pl-3"><span className="h-2 w-24 shrink-0 rounded-full bg-emerald-400" /><span className="h-2 w-12 shrink-0 rounded-full bg-fuchsia-400" /></div>
+                      <div className="flex gap-1.5 pt-1"><span className="h-2 w-12 shrink-0 rounded-full bg-purple-400" /><span className="h-2 w-16 shrink-0 rounded-full bg-indigo-400" /></div>
+                    </div>
+                    <div className="overflow-hidden rounded-xl border border-purple-300/30 bg-violet-300 shadow-lg shadow-purple-950/40">
+                      <img
+                        src="/Profile.jpeg"
+                        alt="Sakshi Prajapati"
+                        width="224"
+                        height="280"
+                        fetchpriority="high"
+                        className="aspect-[4/5] h-full w-full object-cover object-top mix-blend-multiply"
+                      />
+                    </div>
                   </div>
                 </div>
                 <div aria-hidden="true" className="mx-auto mt-5 h-5 w-[88%] rounded-b-xl border-x border-b border-purple-400/20 bg-gradient-to-b from-[#251443] to-[#100a20]" />
