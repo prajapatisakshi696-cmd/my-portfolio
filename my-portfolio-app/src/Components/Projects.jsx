@@ -6,6 +6,22 @@ const GITHUB_PROFILE = "https://github.com/prajapatisakshi696-cmd";
 // Put screenshots in /public/projects/ using these names (a gradient shows if missing).
 const PROJECTS = [
   {
+      title: "Travio – Travel Package Explorer",
+    desc: "Explore destinations and view package details in an interactive, responsive layout.",
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "SQLite",
+      "Neon PostgreSQL",
+      "GSAP"
+    ],
+    image: "/projects/Travio.png",
+    github: "https://github.com/prajapatisakshi696-cmd/travio",
+    live: "https://travio-jade.vercel.app/",
+  },  
+  {
     title: "Memories – Image Sharing App",
     desc: "Full-stack social app with secure login, image uploads, likes and comments.",
     tags: ["React", "Node.js", "Express", "MongoDB", "JWT"],
@@ -21,20 +37,7 @@ tags: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
     github: "https://github.com/prajapatisakshi696-cmd/SupportHub",
     live: "https://support-hub-weld.vercel.app/",
   },
-  {
-    title: "Travio – Travel Package Explorer",
-    desc: "Explore destinations and view package details in an interactive, responsive layout.",
-    tags: [
-  "Next.js",
-  "Responsive UI",
-  "Destination Browsing",
-  "Package Details",
-  "Interactive UI",
-],
-    image: "/projects/Travio.png",
-    github: "https://github.com/prajapatisakshi696-cmd/travio",
-    live: "https://travio-jade.vercel.app/",
-  },
+       
   
 {
     title: "showing-planner – Event Planning App",
