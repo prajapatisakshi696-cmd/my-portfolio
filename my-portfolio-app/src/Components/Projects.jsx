@@ -29,14 +29,7 @@ const PROJECTS = [
     github: "https://github.com/prajapatisakshi696-cmd/Memories",
     live: "https://memories-13ld.vercel.app",
   },
-  {
-    title: "SupportHub – Customer Support Platform",
-    desc: "A platform for managing customer support tickets, with user authentication and ticket tracking.",
-tags: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
-    image: "/projects/SupportHub.png",
-    github: "https://github.com/prajapatisakshi696-cmd/SupportHub",
-    live: "https://support-hub-weld.vercel.app/",
-  },
+  
        
   
 {
