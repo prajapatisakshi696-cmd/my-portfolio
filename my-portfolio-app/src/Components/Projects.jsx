@@ -20,7 +20,15 @@ const PROJECTS = [
     image: "/projects/Travio.png",
     github: "https://github.com/prajapatisakshi696-cmd/travio",
     live: "https://travio-jade.vercel.app/",
-  },  
+  }, 
+  {
+    title: "SupportHub – Customer Support Platform",
+    desc: "A platform for managing customer support tickets, with user authentication and ticket tracking.",
+tags: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
+    image: "/projects/SupportHub.png",
+    github: "https://github.com/prajapatisakshi696-cmd/SupportHub",
+    live: "https://support-hub-weld.vercel.app/",
+  }, 
   {
     title: "Memories – Image Sharing App",
     desc: "Full-stack social app with secure login, image uploads, likes and comments.",
@@ -28,10 +36,7 @@ const PROJECTS = [
     image: "/projects/memories.png",
     github: "https://github.com/prajapatisakshi696-cmd/Memories",
     live: "https://memories-13ld.vercel.app",
-  },
-  
-       
-  
+  }, 
 {
     title: "showing-planner – Event Planning App",
     desc: "Plan and manage events with a user-friendly interface, including scheduling and guest management.",
