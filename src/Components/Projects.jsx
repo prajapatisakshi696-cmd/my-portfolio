@@ -6,38 +6,45 @@ const GITHUB_PROFILE = "https://github.com/prajapatisakshi696-cmd";
 // Put screenshots in /public/projects/ using these names (a gradient shows if missing).
 const PROJECTS = [
   {
+      title: "Travio – Travel Package Explorer",
+    desc: "Explore destinations and view package details in an interactive, responsive layout.",
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "SQLite",
+      "Neon PostgreSQL",
+      "GSAP"
+    ],
+    image: "/projects/Travio.png",
+    github: "https://github.com/prajapatisakshi696-cmd/travio",
+    live: "https://travio-jade.vercel.app/",
+  }, 
+  {
+    title: "SupportHub – Customer Support Platform",
+    desc: "A platform for managing customer support tickets, with user authentication and ticket tracking.",
+tags: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
+    image: "/projects/SupportHub.png",
+    github: "https://github.com/prajapatisakshi696-cmd/SupportHub",
+    live: "https://support-hub-weld.vercel.app/",
+  }, 
+  {
     title: "Memories – Image Sharing App",
     desc: "Full-stack social app with secure login, image uploads, likes and comments.",
     tags: ["React", "Node.js", "Express", "MongoDB", "JWT"],
     image: "/projects/memories.png",
     github: "https://github.com/prajapatisakshi696-cmd/Memories",
     live: "https://memories-13ld.vercel.app",
-  },
-  {
-    title: "SupportHub – Customer Support Platform",
-    desc: "A platform for managing customer support tickets, with user authentication and ticket tracking.",
-    tags: ["React.js", "Tailwind CSS"],
-    image: "/projects/supporthub.png",
-    github: "https://github.com/prajapatisakshi696-cmd/SupportHub",
-    live: "https://support-hub-weld.vercel.app/",
-  },
-  // {
-  //   title: "Travel Package Explorer",
-  //   desc: "Explore destinations and view package details in an interactive, responsive layout.",
-  //   tags: ["React.js", "Responsive UI"],
-  //   image: "/projects/travel-explorer.png",
-  //   github: "https://github.com/prajapatisakshi696-cmd/travel-package-explorer",
-  //   live: "https://travel-package-explorer.vercel.app/",
-  // },
-  
-  // {
-  //   title: "Fetch User Using API",
-  //   desc: "React app that fetches user data from an API and renders it dynamically.",
-  //   tags: ["React.js", "REST API"],
-  //   image: "/projects/fetch-user.png",
-  //   github: "https://github.com/prajapatisakshi696-cmd/fetch-user-using-api",
-  //   live: "https://fetch-user-using-api.vercel.app/",
-  // },
+  }, 
+{
+    title: "showing-planner – Event Planning App",
+    desc: "Plan and manage events with a user-friendly interface, including scheduling and guest management.",
+    tags: ["React", "Event Management", "Scheduling", "Guest Management", "User-Friendly UI"],
+    image: "/projects/showing-planner.png",
+    github: "https://github.com/prajapatisakshi696-cmd/showing-planner",
+    live: "https://showing-planner-olive.vercel.app/",
+}
 ];
 
 function Thumbnail({ src, title }) {
