@@ -4,6 +4,7 @@ import {
 } from "react-icons/fa";
 import {
   SiTypescript, SiNextdotjs, SiTailwindcss, SiExpress, SiMongodb, SiPostman, SiVercel,
+  SiPostgresql, SiSqlite, SiGsap, SiJsonwebtokens,
 } from "react-icons/si";
 import { TbApi } from "react-icons/tb";
 import { VscVscode } from "react-icons/vsc";
@@ -20,24 +21,28 @@ const GROUPS = [
     ],
   },
   {
-    label: "Frameworks",
+    label: "Frameworks & Animation",
     items: [
       { name: "Next.js", Icon: SiNextdotjs, color: "#FFFFFF" },
       { name: "Tailwind CSS", Icon: SiTailwindcss, color: "#38BDF8" },
+      { name: "GSAP", Icon: SiGsap, color: "#88CE02" },
     ],
   },
   {
-    label: "Backend",
+    label: "Backend & Auth",
     items: [
       { name: "Node.js", Icon: FaNodeJs, color: "#5FA04E" },
       { name: "Express.js", Icon: SiExpress, color: "#FFFFFF" },
       { name: "REST APIs", Icon: TbApi, color: "#C084FC" },
+      { name: "JWT", Icon: SiJsonwebtokens, color: "#FFFFFF" },
     ],
   },
   {
-    label: "Database & Tools",
+    label: "Databases & Tools",
     items: [
       { name: "MongoDB", Icon: SiMongodb, color: "#47A248" },
+      { name: "PostgreSQL", Icon: SiPostgresql, color: "#4169E1" },
+      { name: "SQLite", Icon: SiSqlite, color: "#74AADB" },
       { name: "Git", Icon: FaGitAlt, color: "#F05032" },
       { name: "GitHub", Icon: FaGithub, color: "#FFFFFF" },
       { name: "VS Code", Icon: VscVscode, color: "#3B9AE1" },
